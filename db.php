@@ -9,11 +9,11 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 // Database connection settings
-$host = 'mysql-1c3c0ac3-aichitectureportfolio.c.aivencloud.com';
-$user = 'avnadmin';
-$pass = 'AVNS_pTQkXotVlqOKIcrzcmg';
-$db_name = 'defaultdb';
-$port = 17617;
+$host = 'sql207.infinityfree.com';
+$user = 'if0_42741276';
+$pass = 'Baraka2026';
+$db_name = 'if0_42741276_architecture';
+$port = 3306;
 
 // Create database connection
 mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
